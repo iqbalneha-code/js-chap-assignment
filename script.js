@@ -364,18 +364,313 @@
 /////////////////Q No 4/////////////////////////////////
 // is missing..............
 
+/////////////////Q No 5/////////////////////////////////
 
+// let input = +prompt("Enter a number: ", "5");
+// document.write(`<h3>Multiplication Table of ${input}</h3>`);
 
+// let a = input
+// if (input >0 & input <= 50){
+//     document.write("table of " + a +  "<br>");
+//     document.write("<br> "+ a + " x " + 1 + " = "   + a * 1);
+//     document.write("<br> "+ a + " x " + 2 + " = "   + a * 2);
+//     document.write("<br> "+ a + " x " + 3 + " = "   + a * 3);
+//     document.write("<br> "+ a + " x " + 4 + " = "   + a * 4);
+//     document.write("<br> "+ a + " x " + 5 + " = "   + a * 5);
+//     document.write("<br> "+ a + " x " + 6 + " = "   + a * 6);
+//     document.write("<br> "+ a + " x " + 7 + " = "   + a * 7);
+//     document.write("<br> "+ a + " x " + 8 + " = "   + a * 8);
+//     document.write("<br> "+ a + " x " + 9 + " = "   + a * 9);
+//     document.write("<br> "+ a + " x " + 10 + " = "   + a * 10);
 
+// }else{
 
+//     document.write("table of " + 5 +  "<br>");
+//     document.write("<br> "+ 5 + " x " + 1 + " = "   + 5 * 1);
+//     document.write("<br> "+ 5 + " x " + 2 + " = "   + 5 * 2);
+//     document.write("<br> "+ 5 + " x " + 3 + " = "   + 5 * 3);
+//     document.write("<br> "+ 5 + " x " + 4 + " = "   + 5 * 4);
+//     document.write("<br> "+ 5 + " x " + 5 + " = "   + 5 * 5);
+//     document.write("<br> "+ 5 + " x " + 6 + " = "   + 5 * 6);
+//     document.write("<br> "+ 5 + " x " + 7 + " = "   + 5 * 7);
+//     document.write("<br> "+ 5 + " x " + 8 + " = "   + 5 * 8);
+//     document.write("<br> "+ 5 + " x " + 9 + " = "   + 5  * 9);
+//     document.write("<br> "+ 5 + " x " + 10 + " = "   + 5 * 10);
 
+// }
 
+// /////////////////Q No 6/////////////////////////////////
+// part (A)
+// let subject1 = prompt("Enter first subject name:");
+// let subject2 = prompt("Enter second subject name:");
+// let subject3 = prompt("Enter third subject name:");
+// // part (b)
+// let totalMarks = 100;
 
+// // part (c)
 
+// let obtained1 = +prompt("Enter obtained marks in " + subject1);
+// let obtained2 = +prompt("Enter obtained marks in " + subject2);
+// let obtained3 = +prompt("Enter obtained marks in " + subject3);
+// // // part (d)
+// let totalObtained = obtained1 + obtained2 + obtained3;
 
+// let total = totalMarks * 3;
+// var percentage = (totalObtained / total) * 100;
 
+// document.write("<table border='1' cellspacing='0' cellpadding='8'>");
+// // // part (e)
 
+// document.write("<tr>");
+// document.write("<th>Subject</th>");
+// document.write("<th>Total Marks</th>");
+// document.write("<th>Obtained Marks</th>");
+// document.write("<th>Percentage</th>");
+// document.write("</tr>");
 
+// document.write("<tr>");
+// document.write("<td>" + subject1 + "</td>");
+// document.write("<td>" + totalMarks + "</td>");
+// document.write("<td>" + obtained1 + "</td>");
+// document.write("<td>" + obtained1 + "%</td>");
+// document.write("</tr>");
+
+// document.write("<tr>");
+// document.write("<td>" + subject2 + "</td>");
+// document.write("<td>" + totalMarks + "</td>");
+// document.write("<td>" + obtained2 + "</td>");
+// document.write("<td>" + obtained2 + "%</td>");
+// document.write("</tr>");
+
+// document.write("<tr>");
+// document.write("<td>" + subject3 + "</td>");
+// document.write("<td>" + totalMarks + "</td>");
+// document.write("<td>" + obtained3 + "</td>");
+// document.write("<td>" + obtained3 + "%</td>");
+// document.write("</tr>");
+
+// document.write("<tr>");
+// document.write("<th colspan='2'>Total</th>");
+// document.write("<th>" + totalObtained + "</th>");
+// document.write("<th>" + percentage + "%</th>");
+// document.write("</tr>");
+
+// document.write("</table>");
+
+/////////////////////////////chapter 7 (USER INPUT & CONDITIONAL STATEMENT )/////////////////////////////////////////////////////////////
+//////// Assignment # 9-10//////
+
+/////////////////Q No 1/////////////////////////////////
+// let city = prompt("Write city name here!").toLowerCase();
+// if (city === "karachi"){
+//     alert("Welcome to City Of Lights!")
+// }
+
+/////////////////Q No 2/////////////////////////////////
+// let gender = prompt("Write your gender here!").toLowerCase();
+// if (gender === "male"){
+//     alert("Hello Sir");
+// }else if(gender === "female"){
+//         alert("Hello Ma'am");
+ 
+// }else{
+//     alert("hello Guest");
+// }
+/////////////////Q No 3/////////////////////////////////
+// let color = prompt("Enter Traffic Light Color!").toLowerCase();
+// if (color === "red"){
+//     alert("Must Stop");
+// }else if(color === "yellow"){
+//     alert("Ready to move");
+  
+// }else if(color === "green"){
+//     alert("Move Now");
+// }else{
+//        alert("This is not traffic light color!");
+ 
+// }
+/////////////////Q No 4/////////////////////////////////
+// let fuel = prompt("Write remaining fuel in car 'in litres'")
+// if (fuel < 0.25 ){
+//     alert("Please refill the fuel in your car")
+// }else{
+//     alert("No need to fill the fuel in your car")
+// }
+/////////////////Q No 5/////////////////////////////////
+// part a
+// var a = 4;
+// if (++a === 5){
+// alert("given condition for variable a is true");
+// }
+// alert message is showing............
+// part b
+// var b = 82;
+// if (b++ === 83){
+// alert("given condition for variable b is true");
+// }
+// alert message is not showing............
+// part c
+// var c = 12;
+// if (c++ === 13){
+// alert("condition 1 is true");
+// }
+// if (c === 13){
+// alert("condition 2 is true");
+// }
+// if (++c < 14){
+// alert("condition 3 is true");
+// }
+// if(c === 14){
+// alert("condition 4 is true");
+// }
+// condition 2  and 4 is true
+// part d
+// var materialCost = 20000;
+// var laborCost = 2000;
+// var totalCost = materialCost + laborCost;
+// if (totalCost === laborCost + materialCost){
+// alert("The cost equals");
+// }
+// the cost equals
+// part e
+// if (true){
+// alert("True");
+// }
+// if (false){
+// alert("False");
+// }
+// true
+// part f
+// if("car" < "cat"){
+// alert("car is smaller than cat");
+// }
+// alert is showing......
+
+/////////////////Q No 6/////////////////////////////////
+// let marks = prompt("write 3 subjects mark here!");
+// let totalMarks = prompt("write total marks of 3 subjects!");
+// let percent = (marks/totalMarks * 100);
+// document.write(`<h3>Marksheet</h3><br>`);
+// document.write("obtained marks: " + marks + "<br>");
+// document.write("total marks: " + totalMarks + "<br>");
+// document.write("percentage : " + percent + "%<br>");
+
+// if (percent <= 80){
+//     document.write("A-one grade" + "<br>");
+//     document.write("Remarks : Excellence" + "<br>");
+    
+//  }
+//  else if (percent <= 70){
+//     document.write("A grade" + "<br>");
+//     document.write("Remarks : good" + "<br>");
+    
+//  }else if (percent <= 60){
+//     document.write("B grade" + "<br>");
+    // document.write("Remarks : You need to improve");  
+//  }else if(percent > 60){
+//     document.write("Fail");
+//     document.write("Remarks : Sorry");  
+
+// }
+/////////////////Q No 7/////////////////////////////////
+// let num = 8;
+// let userInput = +prompt("guess the number from 1 to 10!");
+// if (userInput === num){
+//     alert("Bingo, Correct ANswer");
+// }else if(userInput === (num + 1)){
+//     alert("Close enough to the correct answer");
+
+// }else{
+//     alert("Try Again!");
+// }
+/////////////////Q No 8/////////////////////////////////
+
+// let num = +prompt("Check the number is divisible by 3 or not");
+// if (num % 3 === 0){
+//     alert("Divisible by 3");
+
+// }else{
+//         alert("Not Divisible by 3");
+
+// }
+/////////////////Q No 9/////////////////////////////////
+
+// let num = +prompt("Check the number is even or odd");
+// if(num % 2 == 0){
+//     alert("the number even!");
+
+// }else if (num % 2){
+//         alert("the number is odd");
+
+// }else{
+//     alert("Not A Number (NAN)");
+// }
+/////////////////Q No 10/////////////////////////////////
+// let temp = +prompt("Write Temperature here ! (in calsius scale)");
+// if (temp > 40){
+//     document.write("It is too hot outside.");
+
+//     }else if(temp > 30){
+//     document.write("The Weather today is Normal.");
+
+//     }else if(temp > 20){
+//     document.write("Today’s Weather is cool");
+
+//     }else if(temp > 10){
+//     document.write("OMG! Today’s weather is so Cool.");
+
+//     }else if(temp > 0){
+//     document.write("The End");
+
+// }
+/////////////////Q No 11/////////////////////////////////
+// let firstNum = +prompt("Enter first number:");
+// let secNum = +prompt("Enter second number:");
+
+// let operator = prompt("Enter operation (+, -, *, /, %):");
+
+// let result;
+
+// if (operator == "+") {
+//     result = firstNum + secNum;
+//     alert("Result = " + result);
+// }
+// else if (operator == "-") {
+//     result = firstNum - secNum;
+//     alert("Result = " + result);
+// }
+// else if (operator == "*") {
+//     result = firstNum * secNum;
+//     alert("Result = " + result);
+// }
+// else if (operator == "/") {
+//     if (secNum != 0) {
+//         result = firstNum / secNum;
+//         alert("Result = " + result);
+//     }
+//     else {
+//         alert("Cannot divide by zero!");
+//     }
+// }
+// else if (operator == "%") {
+//     if (secNum != 0) {
+//         result = firstNum % secNum;
+//         alert("Result = " + result);
+//     }
+//     else {
+//         alert("Cannot divide by zero!");
+//     }
+// }
+// else {
+//     alert("Invalid Operation!");
+// }
+
+/////////////////////////////chapter 9 - 11 complete///////////////////////////////////////////
+
+/////////////////////////////chapter 12 (IF…ELSE & ELSE IF STATEMENT,TESTING SET OF CONDITions)/////////////////////////////////////////////////////////////
+//////Assignment # 12-13 //////
+
+/////////////////Q No 1/////////////////////////////////
 
 
 
