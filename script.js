@@ -672,5 +672,578 @@
 
 /////////////////Q No 1/////////////////////////////////
 
+// let input = prompt("Enter a number or character:");
+
+// let ascii = input.charCodeAt(0);
+
+// if (ascii >= 48 && ascii <= 57) {
+//     document.write("Given input is a Number");
+// }
+// else if (ascii >= 65 && ascii <= 90) {
+//     document.write("Given input is an Uppercase Letter");
+// }
+// else if (ascii >= 97 && ascii <= 122) {
+//     document.write("Given input is a Lowercase Letter");
+// }
+// else {
+//     document.write("Invalid Input");
+// }
+
+/////////////////////Q No 2/////////////////////////////////
+
+// let num1 = parseInt(prompt("Enter the first integer:"));
+// let num2 = parseInt(prompt("Enter the second integer:"));
+
+// if (num1 > num2) {
+//   console.log(`The larger integer is ` + num1 );
+// } 
+// else if (num2 > num1)  {
+//   console.log(`The larger integer is ` + num2 );
+
+// } else if (num1 === num2){
+//     console.log(`Both integers are equal (${num1}).`);
+
+// } else {
+//     console.log("please enter a valid 2 digit num");
+    
+// }
+/////////////////Q No 3/////////////////////////////////
+// let num = +prompt("Enter a num to find either is + , - ,  0!");
+// if (num > 0){
+//     alert("The number is positive");
+// }else if(num < 0){
+//     alert("The number is negative");
+
+// }else if (num === 0){
+//     alert("A number is zero");
+// }
+
+/////////////////Q No 4/////////////////////////////////
+
+// let char = prompt("Write one letter here to find vowels!").toLowerCase();
+// let vowel = ["a" , "e" , "i" , "o" , "u"];
+
+// if (char === vowel[0]){
+//     alert("This is Vowel letter");
+//     }else if(char === vowel[1]){
+//     alert("This is Vowel letter");
+
+// }else if(char === vowel[2]){
+//     alert("This is Vowel letter");
+
+// }else if(char === vowel[3]){
+//     alert("This is Vowel letter");
+
+// }else if(char === vowel[4]){
+//     alert("This is Vowel letter");
+
+// }else{
+//         alert("This is not aaaaaaaaa Vowel letter");
+
+// }
+/////////////////Q No 5/////////////////////////////////
+// let pass = "neha1234";//part a
+// let userPass = prompt("Enter your password here!");//part b
+// // part c
+// if (userPass === "" || userPass === " "){
+//     alert("Please Enter  A password!");
+// }else if (userPass === pass){
+//     alert ("Correct! The password you entered matches the original password");
+// }else{
+//     alert("Incorrect password");
+// }                           
+/////////////////Q No 6/////////////////////////////////
+// fix the problem
+// var greeting; //2 corrections //number 1 is this
+// var hour = 13;
+// if (hour < 18) {
+//     greeting = "Good day";
+//     alert(greeting);
+// }
+//number 2 is this
+// var greeting; 
+// var hour = prompt("Enter time hours!");
+// if (hour < 18) {
+//     greeting = "Good day";
+//     alert(greeting);
+// }else{
+//     greeting = "Good evening";
+//     alert(greeting);
+// }
+/////////////////Q No 7/////////////////////////////////
+// let time = prompt("Enter time in 24  hours format!");
+// if (time > 0 && time <= 12){
+//     alert("good morning");
+// }else if(time > 12 && time <= 16){
+//     alert("good afternoon");
+
+// }else if(time > 16 && time <= 21){
+//     alert("good evening");
+
+// }else if(time > 21 && time < 25){
+//     alert("good night");
+
+// }else{
+//     alert("Time not defined");
+
+// }
+
+/////////////////////////////chapter 12 - 13 complete///////////////////////////////////////////
+
+/////////////////////////////chapter 14 (array)/////////////////////////////////////////////////////////////
+//////Assignment # 13 - 15 //////
+
+/////////////////Q No 1/////////////////////////////////
+// let arr = [];
+// /////////////////Q No 2/////////////////////////////////
+// let newArr = new Array();
+// /////////////////Q No 3/////////////////////////////////
+
+// let StrArray = [apple , mango , banana];
+// /////////////////Q No 4/////////////////////////////////
+
+// let numArr = [10 , 12 , 15];
+// /////////////////Q No 5/////////////////////////////////
+// let boolArr = [true , false];
+// /////////////////Q No 6/////////////////////////////////
+
+// let mixArr = [apple , 25 , banana , 10 , cherry];
+/////////////////Q No 7/////////////////////////////////
+// let eduInPk = ["SSC" , "HSC" , "BCS" , "BS" , "BCOM" , "MS" , "M. Phil." , "PhD"];
+// document.write("<h2>Qualification</h2>");
+// document.write("1) " + eduInPk[0]  + "<br>");
+// document.write("2) " + eduInPk[1] + "<br>");
+// document.write("3) " + eduInPk[2] + "<br>");
+// document.write("4) " + eduInPk[3] + "<br>");
+// document.write("5) " + eduInPk[4] + "<br>");
+// document.write("6) " + eduInPk[5] + "<br>");
+// document.write("7) " + eduInPk[6] + "<br>");
+// document.write("8) " + eduInPk[7] + "<br>");
+/////////////////Q No 8/////////////////////////////////
+// let student = ["maha" , "aqsa" , "tooba"];
+// let score = [480 , 200 , 380];
+// document.write("Score of " + student[0] + " is " + score[0] + "  " + "Percentage " + (score[0]/500) * 100 + " % <br>")
+// document.write("Score of " + student[1] + " is " + score[1] + "  " + "Percentage " + (score[1]/500) * 100 + " % <br>")
+// document.write("Score of " + student[2] + " is " + score[2] + "  " + "Percentage " + (score[2]/500) * 100 + " % <br>")
+
+/////////////////Q No 9/////////////////////////////////
+// let color = [ "pink " , "blue " , "white " , "black"];
+// document.write("Original Array " + color + "<br>")
+// let arr = prompt("What color you want to  add in the beginning ");//part a 
+// color.unshift(arr);
+// document.write("After adding at beginning: " + color + "<br>");
+
+// let lastColor = prompt("What color you want to  add on the last ");//part b
+// color.push(lastColor);
+// document.write("After adding at last: " + color + "<br>");
+// //part c
+// color.unshift("yellow,");
+// color.unshift("golden,");
+// document.write("updated array after add 2 more colors "  + color + "<br>");
+// color.shift();//part d
+// document.write("updated array after remove 1  color from start "  + color + "<br>");
+// color.pop();//part e
+// document.write("updated array after remove 1 color from last "  + color + "<br>");
+// // part f
+// let color = [ "pink " , "blue " , "white " , "black"];
+// document.write("Original Array :   " + color + "<br>")
+
+// let colorName = prompt("Enter color name!");
+// let index = +prompt("Write a number which has you want to add a color");
+// color.splice(index, 0, colorName);
+// document.write("new array : " + color)
+
+
+// // // part g
+// let color = ["pink", "blue", "white", "black" , "grey " , "golden"];
+
+// document.write("Original Array: " + color + "<br>");
+
+// let index = +prompt("Enter index from which you want to delete colors:");
+// let dltIndex = +prompt("How many colors do you want to delete?");
+// color.splice(index, dltIndex);
+// document.write("New Array: " + color);
+
+/////////////////Q No 10/////////////////////////////////
+ 
+// let scores = [85, 60, 95, 45, 75, 30];
+
+// document.write("Original Scores: " + scores + "<br>");
+
+// scores.sort();
+
+// document.write("Scores in Ascending Order " + scores);
+/////////////////Q No 11/////////////////////////////////
+
+// let cities = ["karachi " , " lahore " , " peshawar " , " Islamabad " , " Quetta"];
+// document.write("Original Array : " + cities);
+// let selectedCities = cities.slice(1 , 3)
+// document.write("<br> selected Array : " + selectedCities);
+
+
+/////////////////Q No 12/////////////////////////////////
+// let arr = ["This", "is" , "my", "cat"];
+// document.write(arr + "<br>")
+// let str = arr.join(" ");
+// document.write(str);
+
+/////////////////Q No 13/////////////////////////////////
+
+
+// let arr = [];
+// arr.push(" Apple ");
+// arr.push(" Mango ");
+// arr.push(" Banana ");
+// arr.push(" Orange ");
+
+// document.write("Original Array : " + arr + "<br>");
+// let first = arr.shift();
+// let second = arr.shift();
+// let third = arr.shift();
+// let fourth = arr.shift();
+
+// document.write("First Out: " + first + "<br>");
+// document.write("Second Out: " + second + "<br>");
+// document.write("Third Out: " + third + "<br>");
+// document.write("Fourth Out: " + fourth + "<br>");
+
+// document.write("Final array: " + arr);
+
+/////////////////Q No 14////////////////////////////////
+// let arr = [];
+// arr.unshift(" Apple ");
+// arr.unshift(" Mango ");
+// arr.unshift(" Banana ");
+// arr.unshift(" Orange ");
+
+// document.write("Original Array : " + arr + "<br>");
+// let first = arr.shift();
+// let second = arr.shift();
+// let third = arr.shift();
+// let fourth = arr.shift();
+
+// document.write("First Out: " + first + "<br>");
+// document.write("Second Out: " + second + "<br>");
+// document.write("Third Out: " + third + "<br>");
+// document.write("Fourth Out: " + fourth + "<br>");
+
+// document.write("Final array: " + arr);
+/////////////////Q No 15////////////////////////////////
+// let phone = ["Apple ", " Samsung ", " Motorola ", " Nokia ", " Sony  " , " Haier"]
+// document.write("<select>");
+
+// for (let i = 0; i < phone.length; i++) {
+//     document.write("<option>" + phone[i] + "</option>");
+// }
+
+// document.write("</select>");
+
+/////////////////////////////chapter 13 - 15  complete///////////////////////////////////////////
+
+/////////////////////////////chapter 16 (ARRAYS AND LOOP)/////////////////////////////////////////////////////////////
+//////Assignment # 17-20 //////
+/////////////////Q No 1////////////////////////////////
+// let arr  = [[],[],[]];
+
+
+
+
+/////////////////Q No 2////////////////////////////////
+
+// let arr = [ [0 , 1 , 2 , 3 ], 
+//            [1 , 0 , 1 , 2  ], 
+//            [ 2 , 1 , 0 , 1 ]];
+// document.write(arr);
+
+/////////////////Q No 3////////////////////////////////
+
+// for (let i = 1; i <= 10; i++ ){
+// document.write(i);
+// };
+
+/////////////////Q No 4////////////////////////////////
+// let number = +prompt("Enter a number ehich do you want to print a table of: ");
+// let length = +prompt("Enter table length");
+
+// for (let i = 1; i <= length; i++) {
+//     console.log(number + " x " + i + " = " + (number * i));
+// }
+// /////////////////Q No 5////////////////////////////////
+// let fruits = [" apple " , " banana " , " mango " , " orange " , " strawberry "];
+// for (let i = 0;  i < fruits.length; i++ ){
+//     console.log(fruits[i]);
+// }
+// /////////////////Q No 6////////////////////////////////
+// part a
+// document.write(`<h2>Forward Counting</h2>`)
+// for (let i = 1; i <= 15; i++ ){
+// document.write(i + " , ");
+// };
+// part b
+// document.write(`<h2>Backward Counting</h2>`)
+
+// for (let i = 15; i >= 1; i-- ){
+//     document.write(i + " , ");
+// };
+
+// part c
+// document.write(`<h2>Even  Number</h2>`)
+
+// for (let i = 0; i <= 16 ; i += 2){
+//     document.write(i + " , ")
+// }
+// part d
+// document.write(`<h2>odd  Number</h2>`)
+
+// for (let i = 1; i <= 15 ; i += 2){
+//     document.write(i + " , ")
+// }
+// part e
+
+// document.write(`<h2>series  Number</h2>`)
+
+// for (let i = 2; i <= 20 ; i += 2){
+//     document.write(i + " k, ");
+// }
+
+// /////////////////Q No 7////////////////////////////////
+// let bakery = ["pastry" , "bread" , "cake" , "apple pie" , "cookies" , "chips" , "patties"];
+// let user = prompt("What do you want from our bakery?");
+// let found = false;
+// if (bakery[0] === user) {
+//     alert(user + " is available in our bakery.");
+// } else if(bakery[1] === user){
+//         alert(user + " is available in our bakery.");
+
+
+// }else if(bakery[2] === user){
+//         alert(user + " is available in our bakery.");
+
+
+// }else if(bakery[3] === user){
+//         alert(user + " is available in our bakery.");
+
+
+// }else if(bakery[4] === user){
+//         alert(user + " is available in our bakery.");
+
+
+// }else if(bakery[5] === user){
+//         alert(user + " is available in our bakery.");
+
+
+// }else if(bakery[7] === user){
+//         alert(user + " is available in our bakery.");
+
+
+// }
+// else {
+//     alert(user + " is not available in our bakery .");
+// }
+// /////////////////Q No 8////////////////////////////////
+
+// let arr = [25 , 60 , 90 , 41 , 54 , 40];
+// let largest = arr[0];
+// for(let i = 1; i < arr.length ; i++){
+//     if(arr[i] > largest){
+//             largest = arr[i];
+//     }
+// }
+// document.write(largest + " is a largest number in an array <br>")
+// document.write("Our array : " + arr);
+
+// /////////////////Q No 9////////////////////////////////
+
+
+// let arr = [25 , 60 , 90 , 41 , 54 , 40];
+// let largest = arr[0];
+// for(let i = 1; i > arr.length ; i++){
+//     if(arr[i] > largest){
+//             largest = arr[i];
+//     }
+// }
+// document.write(largest + " is a smallest number in an array <br>")
+// document.write("Our array : " + arr);
+
+// // /////////////////Q No 10////////////////////////////////
+// for(let i = 5; i <= 100 ; i  += 5){
+//    document.write(i + " , ")
+// }
+
+/////////////////////////////chapter 17 - 20 complete///////////////////////////////////////////
+
+/////////////////////////////chapter  21 - 25 (STRING METHODS)/////////////////////////////////////////////////////////////
+//////Assignment # 21-25//////
+
+/////////////////Q No 1/////////////////////////////////
+
+// let firstName = prompt("Write your first name here !");
+// let secName = prompt("Write your second name here !");
+// let fullName = (firstName + " " + secName);
+// document.write(fullName);
+/////////////////Q No 2/////////////////////////////////
+// let mobile = prompt(`Enter your favourite mobile model! 
+//     such that 
+//     i phone 
+//     infinix
+//     oppo etc`);
+// document.write("my favourite mobile is " + mobile + " and its length is  "  + mobile.length);
+/////////////////Q No 3/////////////////////////////////
+
+// let country = "Pakistani";
+// document.write( "the index of n in word ' pakistani  ' is  " + country.indexOf('n'));
+
+/////////////////Q No 4/////////////////////////////////
+// let word = "Hello World";
+
+// document.write( "the last  index of l  in word ' hello world  ' is  " + word.lastIndexOf('l'));
+
+/////////////////Q No 5/////////////////////////////////
+
+// let country = "Pakistani";
+// document.write( "on the 3rd index of word 'pakistani' the letter is :   " + country.charAt(3));
+
+
+/////////////////Q No 6/////////////////////////////////
+
+// let word1 = "pakis";
+// let word2 = "tani";
+// document.write("word " +  word1.concat(word2));
+
+/////////////////Q No 7/////////////////////////////////
+// let city1 = "hyderabad";
+// document.write(  " a word hyderabad is replaced by   "        +    city1.replace("hyder" , "islam" ));
+
+/////////////////Q No 8/////////////////////////////////
+
+// var message = "Ali and Sami are best friends. They play cricket and football together.";
+
+// let para =   message.replaceAll("and" , "&");
+// document.write(para);
+
+/////////////////Q No 9/////////////////////////////////
+// let str = "476";
+// document.write( "  value : " + str + " <br> ");
+// document.write( " type : "  + typeof(str) + " <br> ");
+// let newStr = parseInt(str + " <br> ");
+// document.write( " value " + newStr + " <br> ");
+// document.write( " type : "  + typeof(newStr) + " <br> ");
+
+/////////////////Q No 10 /////////////////////////////////
+
+// let word = "peanuts";
+// let newWord = word.toUpperCase();
+// document.write(newWord);
+
+/////////////////Q No 11 /////////////////////////////////
+
+
+// let word = prompt("Write Something");
+
+// var result = word.toLowerCase().replace(/\b\w/, function(char) {
+//     return char.toUpperCase();
+// });
+
+// document.write("Title Case: " + result);
+/////////////////Q No 12 /////////////////////////////////
+
+
+// var num = 35.36 ;
+// let result = String(num).replace("." , "" );
+// document.write( "number  " + result + " <br> ");
+// document.write("result :" +  "type of above number : "   + typeof(result));
+/////////////////Q No 13 /////////////////////////////////
+
+
+// let username = prompt("Enter your username here ");
+// for (let i = 0; i < username.length; i++) {
+//     let code = username.charCodeAt(i);
+
+//     if (code === 33 || code === 44 || code === 46 || code === 64) {
+//         alert("Please enter a valid username");
+//         break;
+//     }
+// }
+
+/////////////////Q No 14 /////////////////////////////////
+// let bakery = ["pastry" , "bread" , "cake" , "apple pie" , "cookies" , "chips" , "patties"];
+// let user = prompt("What do you want from our bakery?").toLowerCase();
+// let found = false;
+// if (bakery[0] === user) {
+//     alert(user + " is available in our bakery.");
+// } else if(bakery[1] === user){
+//         alert(user + " is available in our bakery.");
+
+
+// }else if(bakery[2] === user){
+//         alert(user + " is available in our bakery.");
+
+
+// }else if(bakery[3] === user){
+//         alert(user + " is available in our bakery.");
+
+
+// }else if(bakery[4] === user){
+//         alert(user + " is available in our bakery.");
+
+
+// }else if(bakery[5] === user){
+//         alert(user + " is available in our bakery.");
+
+
+// }else if(bakery[7] === user){
+//         alert(user + " is available in our bakery.");
+
+
+// }
+// else {
+//     alert(user + " is not available in our bakery .");
+// }
+
+/////////////////Q No 15 /////////////////////////////////
+
+// let password = prompt("Enter your password");
+
+// let hasAlphabet = false;
+// let hasNumber = false;
+
+// for (let i = 0; i < password.length; i++) {
+//     let code = password.charCodeAt(i);
+
+//     if ((code >= 65 && code <= 90) || (code >= 97 && code <= 122)) {
+//         hasAlphabet = true;
+//     }
+
+//     if (code >= 48 && code <= 57) {
+//         hasNumber = true;
+//     }
+// }
+
+// if (
+//     password.length >= 6 &&
+//     password.charCodeAt(0) >= 65 &&
+//     password.charCodeAt(0) <= 90 ||
+//     password.charCodeAt(0) >= 97 &&
+//     password.charCodeAt(0) <= 122
+// ) {
+//     if (hasAlphabet && hasNumber) {
+//         alert("Valid Password");
+//     } else {
+//         alert("Please enter a valid password");
+//     }
+// } else {
+//     alert("Please enter a valid password");
+// }
+/////////////////Q No 16 /////////////////////////////////
+
+// let  university = "University of Karachi";
+// let arr  =  university.split('');
+// document.write(arr);
+
+
+/////////////////Q No 17 /////////////////////////////////
+
+let input = prompt("Enter something");
+let ne
 
 
